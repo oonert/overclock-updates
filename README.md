@@ -13,7 +13,8 @@ Owners: do not download from here. Open GET UPDATE on your clock (SETTINGS, WIFI
 
 1. Copy the two files into `files/`. Keep the names: `OVERCLOCK_V2_<version>a.bin` (landscape) and `OVERCLOCK_V2_<version>b.bin` (portrait).
 2. Add one entry for each file to `files` in `updates.json`: `shape`, `board`, `version`, `date`, `bytes`, `sha256`, `file`, `changes`.
-3. Commit and push. The update page shows the new version by itself. No website change is needed.
+3. Before the push, check that the size and the SHA-256 of each file match the build output.
+4. Commit and push. The update page shows the new version by itself. No website change is needed.
 
 Do not remove old entries. The page lists them under "Older versions".
 
