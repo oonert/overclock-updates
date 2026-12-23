@@ -1,4 +1,21 @@
 {
-  "made": "2026-12-21",
-  "files": []
+  "made": "2026-12-23",
+  "files": [
+    {
+      "shape": "a",
+      "board": 2,
+      "version": "0.99.233",
+      "date": "2026-12-23",
+      "bytes": 3554928,
+      "sha256": "d1a60a033e0606b5de542ec2e7c253e94897096fda56a3b2b54141170257a96b",
+      "file": "OVERCLOCK_V2_0.99.233a.bin",
+      "changes": [
+        "Games run smoothly.",
+        "HEALTH and SERVICE open right away.",
+        "OVERCLOCK now keeps its logs in month folders on the memory card. It moves your old logs by itself on the first drives after the update. The screen can stutter for a few minutes while it does this.",
+        "Log downloads on the phone work again on a card with many months of logs.",
+        "ERASE LOGS now erases every drive, trip, engine, health and tire log."
+      ]
+    }
+  ]
 }
