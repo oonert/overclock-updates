@@ -16,6 +16,22 @@
         "Log downloads on the phone work again on a card with many months of logs.",
         "ERASE LOGS now erases every drive, trip, engine, health and tire log."
       ]
+    },
+    {
+      "shape": "b",
+      "board": 2,
+      "version": "0.99.233",
+      "date": "2026-12-23",
+      "bytes": 3559024,
+      "sha256": "ff3566efa43767aa98830a75993b6385a9f7303d1dc9be9e7f9eb5991c375e1b",
+      "file": "OVERCLOCK_V2_0.99.233b.bin",
+      "changes": [
+        "Games run smoothly.",
+        "HEALTH and SERVICE open right away.",
+        "OVERCLOCK now keeps its logs in month folders on the memory card. It moves your old logs by itself on the first drives after the update. The screen can stutter for a few minutes while it does this.",
+        "Log downloads on the phone work again on a card with many months of logs.",
+        "ERASE LOGS now erases every drive, trip, engine, health and tire log."
+      ]
     }
   ]
 }
